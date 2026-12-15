@@ -3,7 +3,7 @@
 
 **`Estudante de Engenharia de Software | Desenvolvedor em formação`**
 
-Me chamo Davi Oliveira, tenho 18 anos e sou natural do Distrito Federal, Brasil. Concluí o ensino médio no Centro de Ensino Médio 02 do Gama
+Me chamo Davi Oliveira, tenho 17 anos e sou natural do Distrito Federal, Brasil. Concluí o ensino médio no Centro de Ensino Médio 02 do Gama
 
 Sou apaixonado por tecnologia e tenho interesse em desenvolvimento de software, resolução de problemas e construção de soluções que gerem impacto real. Atualmente, estou direcionando meus estudos para programação, desenvolvimento Back-end e fundamentos da Engenharia de Software, com o objetivo de construir uma carreira sólida na área de tecnologia e conquistar oportunidades internacionais.
 
