@@ -1,7 +1,7 @@
 
 # 👨🏻‍💻 Davi Oliveira
 
-**Desenvolvedor em formação | Futuro Engenheiro de Software**
+**Desenvolvedor em formação **
 
 Me chamo Davi Oliveira, tenho 17 anos e sou natural do Distrito Federal, Brasil. Concluí o ensino médio no Centro de Ensino Médio 02 do Gama.
 
