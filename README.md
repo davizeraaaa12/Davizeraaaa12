@@ -52,12 +52,6 @@ Sou apaixonado por tecnologia e tenho interesse em desenvolvimento de software, 
 - 🇺🇸 Inglês — Básico
 - 🇪🇸 Espanhol — Comunicação
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Davizeraaaa&show_icons=true&theme=transparent&hide_border=true&locale=pt-br)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Davizeraaaa&layout=compact&theme=transparent&hide_border=true)
-
 ## 📫 Contato
 
 [![GitHub](https://img.shields.io/badge/GitHub-Davizeraaaa-181717?style=for-the-badge&logo=github)](https://github.com/Davizeraaaa)
